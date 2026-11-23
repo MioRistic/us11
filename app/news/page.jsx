@@ -12,6 +12,15 @@ import { SlUserFollowing } from 'react-icons/sl';
 
 const Blog = () => {
   const blogPosts = [
+    {
+  "id": 1050,
+  "title": "Americans in Europe: A Solid Weekend of Scattered Contributions, With Pulisic, Aaronson, Cardoso and Berhalter in the Spotlight",
+  "author": "Mio Ristić",
+  "date": "2026-11-23",
+  "excerpt": "Christian Pulisic continued his scoring form, Brenden Aaronson made an impact off the bench, and Johnny Cardoso and Sebastian Berhalter delivered important contributions during a solid weekend for Americans in Europe.",
+  "imageUrl": "https://assets.goal.com/images/v3/imago-sport-1086263234/crop/MM5DIMBTGY5DEMRXGA5G433XMU5DAORSGEYA====/imago-image.jpeg?quality=60&auto=webp&format=pjpg&width=1920",
+  "slug": "mericans-in-europe-pulisic-aaronson-cardoso-berhalter-november-2026"
+},
 {
   "id": 1049,
   "title": "Is Seattle the Biggest Disappointment of the 2026 MLS Season?",

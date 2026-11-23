@@ -19,7 +19,14 @@ interface Post {
 const ACCENT = '#1d4ed8';
 
 const heroItems = [
-
+{
+  "title": "Americans in Europe: Pulisic, Aaronson and Berhalter Lead the Weekend",
+  "subtitle": "A solid weekend for the USMNT contingent, with goals, assists and important contributions across Europe's top leagues.",
+  "image": "https://assets.goal.com/images/v3/imago-sport-1086263234/crop/MM5DIMBTGY5DEMRXGA5G433XMU5DAORSGEYA====/imago-image.jpeg?quality=60&auto=webp&format=pjpg&width=1920",
+  "link": "/news/americans-in-europe-pulisic-aaronson-cardoso-berhalter-november-2026",
+  "external": false,
+  "cta": "Read the full story"
+},
 {
   "title": "Is Seattle the Biggest Disappointment of the 2026 MLS Season?",
   "subtitle": "Seattle's season began with contender ambitions and ended in a Wild Card exit. US11 examines the gap between expectations and reality.",
@@ -41,14 +48,6 @@ const heroItems = [
   "subtitle": "An emotional farewell brought Mauricio Pochettino’s USMNT tenure to an unexpected end, as Manchester United offered him a new challenge at Old Trafford.",
   "image": "https://assets.goal.com/images/v3/getty-2304964763/crop/MM5DGOJTGY5DEMRRGQ5G433XMU5DGOBYHI4DK===/GettyImages-2304964763.jpg",
   "link": "/news/pochettino-cried-usmnt-manchester-united-departure-2026",
-  "external": false,
-  "cta": "Read the full story"
-},
-{
-  "title": "The Guardiola-to-USMNT Idea Is Real on One Side. It Is Still a Long Shot on the Other.",
-  "subtitle": "U.S. Soccer has identified Pep Guardiola as a leading candidate if Mauricio Pochettino leaves for Manchester United. The bigger question is whether Guardiola is ready to return to management.",
-  "image": "https://assets.goal.com/images/v3/getty-2277167485/crop/MM5DCMJTGY5DMMZZHJXG653FHI2TUMJQGY======/GettyImages-2277167485.jpg?auto=webp&format=pjpg&width=3840&quality=60",
-  "link": "/news/pep-guardiola-usmnt-manager-pochettino-manchester-united-2026",
   "external": false,
   "cta": "Read the full story"
 },
@@ -83,6 +82,15 @@ const staffPicks = [
 const blogPosts: Post[] = [
 
   {
+  "id": 1050,
+  "title": "Americans in Europe: A Solid Weekend of Scattered Contributions, With Pulisic, Aaronson, Cardoso and Berhalter in the Spotlight",
+  "author": "Mio Ristić",
+  "date": "2026-11-23",
+  "excerpt": "Christian Pulisic continued his scoring form, Brenden Aaronson made an impact off the bench, and Johnny Cardoso and Sebastian Berhalter delivered important contributions during a solid weekend for Americans in Europe.",
+  "imageUrl": "https://assets.goal.com/images/v3/imago-sport-1086263234/crop/MM5DIMBTGY5DEMRXGA5G433XMU5DAORSGEYA====/imago-image.jpeg?quality=60&auto=webp&format=pjpg&width=1920",
+  "link": "/news/americans-in-europe-pulisic-aaronson-cardoso-berhalter-november-2026"
+},
+  {
   "id": 1049,
   "title": "Is Seattle the Biggest Disappointment of the 2026 MLS Season?",
   "author": "Mio Ristić",
@@ -99,16 +107,6 @@ const blogPosts: Post[] = [
   "excerpt": "Christian Pulisic scored twice and Julian Hall continued his impressive rise as the USMNT defeated Haiti 6-0 in the first leg of their Concacaf Nations League quarterfinal, in Mauricio Pochettino’s penultimate match in charge.",
   "imageUrl": "https://assets.goal.com/images/v3/getty-2305143539/crop/MM5DIOBSGY5DGMRRG45G433XMU5DAORQ/GettyImages-2305143539.jpg?quality=60&auto=webp&format=pjpg&width=1920",
   "link": "/news/pulisic-hall-usmnt-haiti-6-0-pochettino-2026"
-}
-,
-{
-  "id": 1047,
-  "title": "Pochettino Cried When He Left the USMNT. Most People Didn’t.",
-  "author": "Mio Ristić",
-  "date": "November 14, 2026",
-  "excerpt": "Mauricio Pochettino became emotional as he explained his decision to leave the USMNT for Manchester United. His departure brings an unexpected end to a project originally planned through the 2030 World Cup.",
-  "imageUrl": "https://assets.goal.com/images/v3/getty-2304964763/crop/MM5DGOJTGY5DEMRRGQ5G433XMU5DGOBYHI4DK===/GettyImages-2304964763.jpg",
-  "link": "/news/pochettino-cried-usmnt-manchester-united-departure-2026"
 }
 ,
 
