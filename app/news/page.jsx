@@ -19,7 +19,7 @@ const Blog = () => {
   "date": "2026-11-23",
   "excerpt": "Christian Pulisic continued his scoring form, Brenden Aaronson made an impact off the bench, and Johnny Cardoso and Sebastian Berhalter delivered important contributions during a solid weekend for Americans in Europe.",
   "imageUrl": "https://assets.goal.com/images/v3/imago-sport-1086263234/crop/MM5DIMBTGY5DEMRXGA5G433XMU5DAORSGEYA====/imago-image.jpeg?quality=60&auto=webp&format=pjpg&width=1920",
-  "slug": "mericans-in-europe-pulisic-aaronson-cardoso-berhalter-november-2026"
+  "slug": "americans-in-europe-pulisic-aaronson-cardoso-berhalter-november-2026"
 },
 {
   "id": 1049,
