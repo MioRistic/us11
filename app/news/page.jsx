@@ -13,6 +13,15 @@ import { SlUserFollowing } from 'react-icons/sl';
 const Blog = () => {
   const blogPosts = [
     {
+  "id": 1051,
+  "title": "MLS’s New Playoff Format Could Finally Deliver the Kind of Drama European Fans Take for Granted",
+  "author": "Mio Ristić",
+  "date": "2026-11-26",
+  "excerpt": "MLS’s expected 2027-28 playoff format could bring two-legged ties, higher stakes and a new level of postseason drama. Here is why the changes could make the league more compelling.",
+  "imageUrl": "https://images.mlssoccer.com/image/private/t_editorial_landscape_8_desktop_mobile/mls/ydvfoajxnvln9pmluznz.jpg",
+  "slug": "mls-new-playoff-format-european-style-drama-2027"
+},
+    {
   "id": 1050,
   "title": "Americans in Europe: A Solid Weekend of Scattered Contributions, With Pulisic, Aaronson, Cardoso and Berhalter in the Spotlight",
   "author": "Mio Ristić",

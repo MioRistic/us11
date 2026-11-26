@@ -19,6 +19,14 @@ interface Post {
 const ACCENT = '#1d4ed8';
 
 const heroItems = [
+  {
+  "title": "MLS’s New Playoff Format Could Finally Deliver European-Style Drama",
+  "subtitle": "Two-legged ties, fewer playoff teams and a new calendar could reshape the MLS postseason from 2027-28.",
+  "image": "https://images.mlssoccer.com/image/private/t_editorial_landscape_8_desktop_mobile/mls/ydvfoajxnvln9pmluznz.jpg",
+  "link": "/news/mls-new-playoff-format-european-style-drama-2027",
+  "external": false,
+  "cta": "Read the full story"
+},
 {
   "title": "Americans in Europe: Pulisic, Aaronson and Berhalter Lead the Weekend",
   "subtitle": "A solid weekend for the USMNT contingent, with goals, assists and important contributions across Europe's top leagues.",
@@ -40,14 +48,6 @@ const heroItems = [
   "subtitle": "Christian Pulisic delivered a brace, Julian Hall continued his breakthrough run, and the United States moved closer to the Nations League semifinals with a commanding 6-0 win over Haiti.",
   "image": "https://assets.goal.com/images/v3/getty-2305143539/crop/MM5DIOBSGY5DGMRRG45G433XMU5DAORQ/GettyImages-2305143539.jpg?quality=60&auto=webp&format=pjpg&width=1920",
   "link": "/news/pulisic-hall-usmnt-haiti-6-0-pochettino-2026",
-  "external": false,
-  "cta": "Read the full story"
-},
-{
-  "title": "Pochettino Cried When He Left the USMNT. Most People Didn’t.",
-  "subtitle": "An emotional farewell brought Mauricio Pochettino’s USMNT tenure to an unexpected end, as Manchester United offered him a new challenge at Old Trafford.",
-  "image": "https://assets.goal.com/images/v3/getty-2304964763/crop/MM5DGOJTGY5DEMRRGQ5G433XMU5DGOBYHI4DK===/GettyImages-2304964763.jpg",
-  "link": "/news/pochettino-cried-usmnt-manchester-united-departure-2026",
   "external": false,
   "cta": "Read the full story"
 },
@@ -80,7 +80,15 @@ const staffPicks = [
 ];
 
 const blogPosts: Post[] = [
-
+{
+  "id": 1051,
+  "title": "MLS’s New Playoff Format Could Finally Deliver the Kind of Drama European Fans Take for Granted",
+  "author": "Mio Ristić",
+  "date": "2026-11-26",
+  "excerpt": "MLS’s expected 2027-28 playoff format could bring two-legged ties, higher stakes and a new level of postseason drama. Here is why the changes could make the league more compelling.",
+  "imageUrl": "https://images.mlssoccer.com/image/private/t_editorial_landscape_8_desktop_mobile/mls/ydvfoajxnvln9pmluznz.jpg",
+  "link": "/news/mls-new-playoff-format-european-style-drama-2027"
+},
   {
   "id": 1050,
   "title": "Americans in Europe: A Solid Weekend of Scattered Contributions, With Pulisic, Aaronson, Cardoso and Berhalter in the Spotlight",
@@ -99,16 +107,6 @@ const blogPosts: Post[] = [
   "imageUrl": "https://assets.goal.com/images/v3/bltbe57792fa91330a8/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-08-29T225717.954.png?quality=60&auto=webp&format=pjpg&width=1920",
   "link": "/news/seattle-sounders-biggest-disappointment-2026"
 },
-{
-  "id": 1048,
-  "title": "Pulisic and Hall Lead a Dominant USMNT as Pochettino’s Exit Begins",
-  "author": "Mio Ristić",
-  "date": "November 15, 2026",
-  "excerpt": "Christian Pulisic scored twice and Julian Hall continued his impressive rise as the USMNT defeated Haiti 6-0 in the first leg of their Concacaf Nations League quarterfinal, in Mauricio Pochettino’s penultimate match in charge.",
-  "imageUrl": "https://assets.goal.com/images/v3/getty-2305143539/crop/MM5DIOBSGY5DGMRRG45G433XMU5DAORQ/GettyImages-2305143539.jpg?quality=60&auto=webp&format=pjpg&width=1920",
-  "link": "/news/pulisic-hall-usmnt-haiti-6-0-pochettino-2026"
-}
-,
 
 
   
