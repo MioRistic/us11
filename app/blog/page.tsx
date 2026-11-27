@@ -49,7 +49,16 @@ const items: CategoryItem[] = [
 ];
 
 const blogPosts: BlogPost[] = [
-
+  {
+  "id": 1052,
+  "title": "MLS Store Black Friday Deals 2026: Best MLS Jerseys, Shirts and Gifts",
+  "author": "Mio Ristić",
+  "date": "2026-11-26",
+  "excerpt": "Looking for the best MLS Black Friday deals? Discover discounted MLS jerseys, Messi and Son Heung-Min merchandise, jackets, shirts and collectibles available at the official MLS Store.",
+  "imageUrl": "https://www.mlsstore.com/content/ws/all/7e1f01c4-fec9-474d-aff5-257e0577bbe4__2400X750.jpg?w=2400",
+  "slug": "mls-store-black-friday-deals-2026"
+}
+,
   {
   "id": 1046,
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",

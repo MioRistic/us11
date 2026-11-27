@@ -20,6 +20,14 @@ const ACCENT = '#1d4ed8';
 
 const heroItems = [
   {
+  "title": "MLS Store Black Friday Deals 2026",
+  "subtitle": "Discover the best Black Friday discounts on MLS jerseys, Messi and Son Heung-Min merchandise, jackets and official club gear.",
+  "image": "https://www.mlsstore.com/content/ws/all/7e1f01c4-fec9-474d-aff5-257e0577bbe4__2400X750.jpg?w=2400",
+  "link": "/blog/mls-store-black-friday-deals-2026",
+  "external": false,
+  "cta": "Shop the Best Deals"
+},
+  {
   "title": "MLS’s New Playoff Format Could Finally Deliver European-Style Drama",
   "subtitle": "Two-legged ties, fewer playoff teams and a new calendar could reshape the MLS postseason from 2027-28.",
   "image": "https://images.mlssoccer.com/image/private/t_editorial_landscape_8_desktop_mobile/mls/ydvfoajxnvln9pmluznz.jpg",
@@ -43,14 +51,7 @@ const heroItems = [
   "external": false,
   "cta": "Read the full story"
 },
-{
-  "title": "Pulisic and Hall Lead a Dominant USMNT as Pochettino’s Exit Begins",
-  "subtitle": "Christian Pulisic delivered a brace, Julian Hall continued his breakthrough run, and the United States moved closer to the Nations League semifinals with a commanding 6-0 win over Haiti.",
-  "image": "https://assets.goal.com/images/v3/getty-2305143539/crop/MM5DIOBSGY5DGMRRG45G433XMU5DAORQ/GettyImages-2305143539.jpg?quality=60&auto=webp&format=pjpg&width=1920",
-  "link": "/news/pulisic-hall-usmnt-haiti-6-0-pochettino-2026",
-  "external": false,
-  "cta": "Read the full story"
-},
+
   {
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",
   "subtitle": "Messi still No. 1. Son, Müller, Lewandowski and Griezmann also make the top five.",
@@ -118,6 +119,15 @@ const blogPosts: Post[] = [
 
 const jerseysBlogPosts: Post[] = [
   {
+  "id": 1052,
+  "title": "MLS Store Black Friday Deals 2026: Best MLS Jerseys, Shirts and Gifts",
+  "author": "Mio Ristić",
+  "date": "2026-11-26",
+  "excerpt": "Looking for the best MLS Black Friday deals? Discover discounted MLS jerseys, Messi and Son Heung-Min merchandise, jackets, shirts and collectibles available at the official MLS Store.",
+  "imageUrl": "https://www.mlsstore.com/content/ws/all/7e1f01c4-fec9-474d-aff5-257e0577bbe4__2400X750.jpg?w=2400",
+  "link": "/blog/mls-store-black-friday-deals-2026"
+},
+  {
   "id": 1046,
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",
   "author": "Mio Ristić",
@@ -135,15 +145,7 @@ const jerseysBlogPosts: Post[] = [
   "imageUrl": "https://i.postimg.cc/jSgdw8JN/Screenshot-2026-10-29-at-5-04-00-PM.png",
   "link": "/blog/peace-collective-street-fighter-mls"
 },
-  {
-  id: 296,
-  title: "Orlando City Just Dropped a Peace Collective x Street Fighter Collection With Griezmann. Here’s What’s Worth Buying.",
-  author: "Mio Ristic",
-  date: "October 22, 2026",
-  excerpt: "Limited Peace Collective drop with Griezmann graphics and Street Fighter mash-ups. Tees, hoodies and jackets now available.",
-  imageUrl: "https://www.mlsstore.com/content/ws/all/71cebf47-8fc9-46ab-b6e7-971b9dc298f2__480X639.jpg?w=480",
-  link: "/blog/griezmann-peace-collective-street-fighter"
-},
+
   
  
 ];
