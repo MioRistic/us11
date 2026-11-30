@@ -19,6 +19,15 @@ interface Post {
 const ACCENT = '#1d4ed8';
 
 const heroItems = [
+
+{
+  "title": "MLS Playoffs 2026: Nashville and Miami Eliminated",
+  "subtitle": "Two stunning upsets have opened up the MLS Cup race and reignited the debate over the value of the regular season.",
+  "image": "https://assets.goal.com/images/v3/getty-2307196010/crop/MM5DINJXGY5DENJXGQ5G433XMU5DAORSGM4Q====/GettyImages-2307196010.jpg?quality=60&auto=webp&format=pjpg&width=1920",
+  "link": "/news/mls-playoffs-2026-nashville-inter-miami-eliminated",
+  "external": false,
+  "cta": "Read the full story"
+},
   {
   "title": "MLS Store Black Friday Deals 2026",
   "subtitle": "Discover the best Black Friday discounts on MLS jerseys, Messi and Son Heung-Min merchandise, jackets and official club gear.",
@@ -40,14 +49,6 @@ const heroItems = [
   "subtitle": "A solid weekend for the USMNT contingent, with goals, assists and important contributions across Europe's top leagues.",
   "image": "https://assets.goal.com/images/v3/imago-sport-1086263234/crop/MM5DIMBTGY5DEMRXGA5G433XMU5DAORSGEYA====/imago-image.jpeg?quality=60&auto=webp&format=pjpg&width=1920",
   "link": "/news/americans-in-europe-pulisic-aaronson-cardoso-berhalter-november-2026",
-  "external": false,
-  "cta": "Read the full story"
-},
-{
-  "title": "Is Seattle the Biggest Disappointment of the 2026 MLS Season?",
-  "subtitle": "Seattle's season began with contender ambitions and ended in a Wild Card exit. US11 examines the gap between expectations and reality.",
-  "image": "https://assets.goal.com/images/v3/bltbe57792fa91330a8/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-08-29T225717.954.png?quality=60&auto=webp&format=pjpg&width=1920",
-  "link": "/news/seattle-sounders-biggest-disappointment-2026",
   "external": false,
   "cta": "Read the full story"
 },
@@ -81,6 +82,16 @@ const staffPicks = [
 ];
 
 const blogPosts: Post[] = [
+
+{
+  "id": 1052,
+  "title": "MLS Playoffs 2026: Nashville SC and Inter Miami Eliminated as MLS Cup Race Opens Up",
+  "author": "Mio Ristić",
+  "date": "2026-11-30",
+  "excerpt": "Nashville SC's historic 77-point season and Inter Miami's title defense have both ended in stunning playoff upsets. With the Eastern Conference wide open, the results have reignited debate over whether MLS rewards regular-season consistency enough.",
+  "imageUrl": "https://assets.goal.com/images/v3/getty-2307196010/crop/MM5DINJXGY5DENJXGQ5G433XMU5DAORSGM4Q====/GettyImages-2307196010.jpg?quality=60&auto=webp&format=pjpg&width=1920",
+  "link": "/news/mls-playoffs-2026-nashville-inter-miami-eliminated"
+},
 {
   "id": 1051,
   "title": "MLS’s New Playoff Format Could Finally Deliver the Kind of Drama European Fans Take for Granted",
@@ -98,15 +109,6 @@ const blogPosts: Post[] = [
   "excerpt": "Christian Pulisic continued his scoring form, Brenden Aaronson made an impact off the bench, and Johnny Cardoso and Sebastian Berhalter delivered important contributions during a solid weekend for Americans in Europe.",
   "imageUrl": "https://assets.goal.com/images/v3/imago-sport-1086263234/crop/MM5DIMBTGY5DEMRXGA5G433XMU5DAORSGEYA====/imago-image.jpeg?quality=60&auto=webp&format=pjpg&width=1920",
   "link": "/news/americans-in-europe-pulisic-aaronson-cardoso-berhalter-november-2026"
-},
-  {
-  "id": 1049,
-  "title": "Is Seattle the Biggest Disappointment of the 2026 MLS Season?",
-  "author": "Mio Ristić",
-  "date": "2026-11-21",
-  "excerpt": "Seattle Sounders finished eighth in the Western Conference and exited the 2026 MLS Cup Playoffs in the Wild Card. Was their season the biggest disappointment in MLS?",
-  "imageUrl": "https://assets.goal.com/images/v3/bltbe57792fa91330a8/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-08-29T225717.954.png?quality=60&auto=webp&format=pjpg&width=1920",
-  "link": "/news/seattle-sounders-biggest-disappointment-2026"
 },
 
 

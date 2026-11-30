@@ -12,6 +12,16 @@ import { SlUserFollowing } from 'react-icons/sl';
 
 const Blog = () => {
   const blogPosts = [
+
+{
+  "id": 1052,
+  "title": "MLS Playoffs 2026: Nashville SC and Inter Miami Eliminated as MLS Cup Race Opens Up",
+  "author": "Mio Ristić",
+  "date": "2026-11-30",
+  "excerpt": "Nashville SC's historic 77-point season and Inter Miami's title defense have both ended in stunning playoff upsets. With the Eastern Conference wide open, the results have reignited debate over whether MLS rewards regular-season consistency enough.",
+  "imageUrl": "https://assets.goal.com/images/v3/getty-2307196010/crop/MM5DINJXGY5DENJXGQ5G433XMU5DAORSGM4Q====/GettyImages-2307196010.jpg?quality=60&auto=webp&format=pjpg&width=1920",
+  "slug": "mls-playoffs-2026-nashville-inter-miami-eliminated"
+},
     {
   "id": 1051,
   "title": "MLS’s New Playoff Format Could Finally Deliver the Kind of Drama European Fans Take for Granted",
