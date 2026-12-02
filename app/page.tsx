@@ -21,6 +21,15 @@ const ACCENT = '#1d4ed8';
 const heroItems = [
 
 {
+  "title": "2026 MLS US Best XI",
+  "subtitle": "US11 selects the 11 standout American players of the 2026 MLS season in a 4-3-3 formation.",
+  "image": "https://assets.goal.com/images/v3/getty-2307195619/crop/MM5DINBVGY5DENJQG45G433XMU5DAORSGAYQ====/GettyImages-2307195619.jpg?quality=60&auto=webp&format=pjpg&width=2160",
+  "link": "/news/2026-mls-us-best-xi-american-players",
+  "external": false,
+  "cta": "Read the full story"
+}
+,
+{
   "title": "MLS Playoffs 2026: Nashville and Miami Eliminated",
   "subtitle": "Two stunning upsets have opened up the MLS Cup race and reignited the debate over the value of the regular season.",
   "image": "https://assets.goal.com/images/v3/getty-2307196010/crop/MM5DINJXGY5DENJXGQ5G433XMU5DAORSGM4Q====/GettyImages-2307196010.jpg?quality=60&auto=webp&format=pjpg&width=1920",
@@ -44,14 +53,7 @@ const heroItems = [
   "external": false,
   "cta": "Read the full story"
 },
-{
-  "title": "Americans in Europe: Pulisic, Aaronson and Berhalter Lead the Weekend",
-  "subtitle": "A solid weekend for the USMNT contingent, with goals, assists and important contributions across Europe's top leagues.",
-  "image": "https://assets.goal.com/images/v3/imago-sport-1086263234/crop/MM5DIMBTGY5DEMRXGA5G433XMU5DAORSGEYA====/imago-image.jpeg?quality=60&auto=webp&format=pjpg&width=1920",
-  "link": "/news/americans-in-europe-pulisic-aaronson-cardoso-berhalter-november-2026",
-  "external": false,
-  "cta": "Read the full story"
-},
+
 
   {
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",
@@ -84,6 +86,15 @@ const staffPicks = [
 const blogPosts: Post[] = [
 
 {
+  "id": 1053,
+  "title": "2026 MLS US Best XI: The Best American Players of the Season",
+  "author": "Mio Ristić",
+  "date": "2026-12-02",
+  "excerpt": "US11 presents its independent 2026 MLS US Best XI, selecting 11 standout American players in a 4-3-3 formation, from goalkeeper Brian Schwake to attacking talents Josh Sargent, Julian Hall and Brian White.",
+  "imageUrl": "https://assets.goal.com/images/v3/getty-2307195619/crop/MM5DINBVGY5DENJQG45G433XMU5DAORSGAYQ====/GettyImages-2307195619.jpg?quality=60&auto=webp&format=pjpg&width=2160",
+  "link": "/news/2026-mls-us-best-xi-american-players"
+},
+{
   "id": 1052,
   "title": "MLS Playoffs 2026: Nashville SC and Inter Miami Eliminated as MLS Cup Race Opens Up",
   "author": "Mio Ristić",
@@ -101,16 +112,7 @@ const blogPosts: Post[] = [
   "imageUrl": "https://images.mlssoccer.com/image/private/t_editorial_landscape_8_desktop_mobile/mls/ydvfoajxnvln9pmluznz.jpg",
   "link": "/news/mls-new-playoff-format-european-style-drama-2027"
 },
-  {
-  "id": 1050,
-  "title": "Americans in Europe: A Solid Weekend of Scattered Contributions, With Pulisic, Aaronson, Cardoso and Berhalter in the Spotlight",
-  "author": "Mio Ristić",
-  "date": "2026-11-23",
-  "excerpt": "Christian Pulisic continued his scoring form, Brenden Aaronson made an impact off the bench, and Johnny Cardoso and Sebastian Berhalter delivered important contributions during a solid weekend for Americans in Europe.",
-  "imageUrl": "https://assets.goal.com/images/v3/imago-sport-1086263234/crop/MM5DIMBTGY5DEMRXGA5G433XMU5DAORSGEYA====/imago-image.jpeg?quality=60&auto=webp&format=pjpg&width=1920",
-  "link": "/news/americans-in-europe-pulisic-aaronson-cardoso-berhalter-november-2026"
-},
-
+  
 
   
  
