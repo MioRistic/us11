@@ -14,6 +14,18 @@ const Blog = () => {
   const blogPosts = [
 
 
+
+  {
+    "id": 1055,
+    "title": "The Road to MLS Cup Just Got Wider: LAFC’s Son Falls Silent, New England Finds Late Magic",
+    "author": "Mio Ristić",
+    "date": "2026-12-03",
+    "category": "MLS",
+    "excerpt": "St. Louis eliminated LAFC after keeping Son Heung-min quiet, while Carles Gil’s 89th-minute free kick sent New England past Philadelphia and into the MLS Cup Playoffs’ final eight.",
+    "imageUrl": "https://assets.goal.com/images/v3/getty-2291591608/crop/MM5DIMBQGM5DEMRVGI5G433XMU5DKMJXHIZDKMY=/GettyImages-2291591608.jpg?quality=60&auto=webp&format=pjpg&width=1920",
+    "slug": "mls-cup-playoffs-road-wider-son-gil-new-england"
+  },
+
 {
   "id": 1054,
   "title": "Vancouver Whitecaps’ Future Is Uncertain: Sacramento Leads Relocation Talks as Sale Drags On",

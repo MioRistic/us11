@@ -20,6 +20,16 @@ const ACCENT = '#1d4ed8';
 
 const heroItems = [
 
+
+
+  {
+    "title": "The Road to MLS Cup Just Got Wider",
+    "subtitle": "Son’s quiet exit and Carles Gil’s late magic reshape the 2026 MLS Cup Playoffs.",
+    "image": "https://assets.goal.com/images/v3/getty-2291591608/crop/MM5DIMBQGM5DEMRVGI5G433XMU5DKMJXHIZDKMY=/GettyImages-2291591608.jpg?quality=60&auto=webp&format=pjpg&width=1920",
+    "link": "/news/mls-cup-playoffs-road-wider-son-gil-new-england",
+    "external": false,
+    "cta": "Read the full story"
+  },
 {
   "title": "Vancouver Whitecaps’ Future Is Uncertain",
   "subtitle": "Sacramento emerges as the leading relocation option as the Whitecaps' ownership search continues.",
@@ -37,14 +47,7 @@ const heroItems = [
   "cta": "Read the full story"
 }
 ,
-{
-  "title": "MLS Playoffs 2026: Nashville and Miami Eliminated",
-  "subtitle": "Two stunning upsets have opened up the MLS Cup race and reignited the debate over the value of the regular season.",
-  "image": "https://assets.goal.com/images/v3/getty-2307196010/crop/MM5DINJXGY5DENJXGQ5G433XMU5DAORSGM4Q====/GettyImages-2307196010.jpg?quality=60&auto=webp&format=pjpg&width=1920",
-  "link": "/news/mls-playoffs-2026-nashville-inter-miami-eliminated",
-  "external": false,
-  "cta": "Read the full story"
-},
+
   {
   "title": "MLS Store Black Friday Deals 2026",
   "subtitle": "Discover the best Black Friday discounts on MLS jerseys, Messi and Son Heung-Min merchandise, jackets and official club gear.",
@@ -86,6 +89,16 @@ const staffPicks = [
 
 const blogPosts: Post[] = [
 
+
+    {
+    "id": 1055,
+    "title": "The Road to MLS Cup Just Got Wider: LAFC’s Son Falls Silent, New England Finds Late Magic",
+    "author": "Mio Ristić",
+    "date": "2026-12-03",
+    "excerpt": "St. Louis eliminated LAFC after keeping Son Heung-min quiet, while Carles Gil’s 89th-minute free kick sent New England past Philadelphia and into the MLS Cup Playoffs’ final eight.",
+    "imageUrl": "https://assets.goal.com/images/v3/getty-2291591608/crop/MM5DIMBQGM5DEMRVGI5G433XMU5DKMJXHIZDKMY=/GettyImages-2291591608.jpg?quality=60&auto=webp&format=pjpg&width=1920",
+    "link": "/news/mls-cup-playoffs-road-wider-son-gil-new-england"
+  },
 {
   "id": 1054,
   "title": "Vancouver Whitecaps’ Future Is Uncertain: Sacramento Leads Relocation Talks as Sale Drags On",
@@ -104,15 +117,7 @@ const blogPosts: Post[] = [
   "imageUrl": "https://assets.goal.com/images/v3/getty-2307195619/crop/MM5DINBVGY5DENJQG45G433XMU5DAORSGAYQ====/GettyImages-2307195619.jpg?quality=60&auto=webp&format=pjpg&width=2160",
   "link": "/news/2026-mls-us-best-xi-american-players"
 },
-{
-  "id": 1052,
-  "title": "MLS Playoffs 2026: Nashville SC and Inter Miami Eliminated as MLS Cup Race Opens Up",
-  "author": "Mio Ristić",
-  "date": "2026-11-30",
-  "excerpt": "Nashville SC's historic 77-point season and Inter Miami's title defense have both ended in stunning playoff upsets. With the Eastern Conference wide open, the results have reignited debate over whether MLS rewards regular-season consistency enough.",
-  "imageUrl": "https://assets.goal.com/images/v3/getty-2307196010/crop/MM5DINJXGY5DENJXGQ5G433XMU5DAORSGM4Q====/GettyImages-2307196010.jpg?quality=60&auto=webp&format=pjpg&width=1920",
-  "link": "/news/mls-playoffs-2026-nashville-inter-miami-eliminated"
-},
+
 
 
   
