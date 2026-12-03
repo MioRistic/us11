@@ -13,6 +13,16 @@ import { SlUserFollowing } from 'react-icons/sl';
 const Blog = () => {
   const blogPosts = [
 
+
+{
+  "id": 1054,
+  "title": "Vancouver Whitecaps’ Future Is Uncertain: Sacramento Leads Relocation Talks as Sale Drags On",
+  "author": "Mio Ristić",
+  "date": "2026-12-03",
+  "excerpt": "The Vancouver Whitecaps remain for sale nearly two years later. With Sacramento emerging as the leading relocation option, the club faces a defining period amid ongoing ownership and stadium uncertainty.",
+  "imageUrl": "https://assets.goal.com/images/v3/getty-2202904445/crop/MM5DGMJWHA5DCNZYGI5G433XMU5DIMBVHI3DSOA=/GettyImages-2202904445.jpg?auto=webp&format=pjpg&width=3840&quality=60",
+  "slug": "vancouver-whitecaps-future-sacramento-relocation-talks"
+},
 {
   "id": 1053,
   "title": "2026 MLS US Best XI: The Best Players of the Season",
@@ -21,8 +31,7 @@ const Blog = () => {
   "excerpt": "US11 presents its independent 2026 MLS US Best XI, selecting 11 standout American players in a 4-3-3 formation, from goalkeeper Brian Schwake to attacking talents Josh Sargent, Julian Hall and Brian White.",
   "imageUrl": "https://assets.goal.com/images/v3/getty-2307195619/crop/MM5DINBVGY5DENJQG45G433XMU5DAORSGAYQ====/GettyImages-2307195619.jpg?quality=60&auto=webp&format=pjpg&width=2160",
   "slug": "2026-mls-us-best-xi-american-players"
-}
-,
+},
 {
   "id": 1052,
   "title": "MLS Playoffs 2026: Nashville SC and Inter Miami Eliminated as MLS Cup Race Opens Up",

@@ -21,6 +21,14 @@ const ACCENT = '#1d4ed8';
 const heroItems = [
 
 {
+  "title": "Vancouver Whitecaps’ Future Is Uncertain",
+  "subtitle": "Sacramento emerges as the leading relocation option as the Whitecaps' ownership search continues.",
+  "image": "https://assets.goal.com/images/v3/getty-2202904445/crop/MM5DGMJWHA5DCNZYGI5G433XMU5DIMBVHI3DSOA=/GettyImages-2202904445.jpg?auto=webp&format=pjpg&width=3840&quality=60",
+  "link": "/news/vancouver-whitecaps-future-sacramento-relocation-talks",
+  "external": false,
+  "cta": "Read the full story"
+},
+{
   "title": "2026 MLS Best 11",
   "subtitle": "US11 selects the 11 standout American players of the 2026 MLS season in a 4-3-3 formation.",
   "image": "https://assets.goal.com/images/v3/getty-2307195619/crop/MM5DINBVGY5DENJQG45G433XMU5DAORSGAYQ====/GettyImages-2307195619.jpg?quality=60&auto=webp&format=pjpg&width=2160",
@@ -45,14 +53,7 @@ const heroItems = [
   "external": false,
   "cta": "Shop the Best Deals"
 },
-  {
-  "title": "MLS’s New Playoff Format Could Finally Deliver European-Style Drama",
-  "subtitle": "Two-legged ties, fewer playoff teams and a new calendar could reshape the MLS postseason from 2027-28.",
-  "image": "https://images.mlssoccer.com/image/private/t_editorial_landscape_8_desktop_mobile/mls/ydvfoajxnvln9pmluznz.jpg",
-  "link": "/news/mls-new-playoff-format-european-style-drama-2027",
-  "external": false,
-  "cta": "Read the full story"
-},
+
 
 
   {
@@ -86,6 +87,15 @@ const staffPicks = [
 const blogPosts: Post[] = [
 
 {
+  "id": 1054,
+  "title": "Vancouver Whitecaps’ Future Is Uncertain: Sacramento Leads Relocation Talks as Sale Drags On",
+  "author": "Mio Ristić",
+  "date": "2026-12-03",
+  "excerpt": "The Vancouver Whitecaps remain for sale nearly two years later. With Sacramento emerging as the leading relocation option, the club faces a defining period amid ongoing ownership and stadium uncertainty.",
+  "imageUrl": "https://assets.goal.com/images/v3/getty-2202904445/crop/MM5DGMJWHA5DCNZYGI5G433XMU5DIMBVHI3DSOA=/GettyImages-2202904445.jpg?auto=webp&format=pjpg&width=3840&quality=60",
+  "link": "/news/vancouver-whitecaps-future-sacramento-relocation-talks"
+},
+{
   "id": 1053,
   "title": "2026 MLS Best 11: The Best Players of the Season",
   "author": "Mio Ristić",
@@ -103,16 +113,7 @@ const blogPosts: Post[] = [
   "imageUrl": "https://assets.goal.com/images/v3/getty-2307196010/crop/MM5DINJXGY5DENJXGQ5G433XMU5DAORSGM4Q====/GettyImages-2307196010.jpg?quality=60&auto=webp&format=pjpg&width=1920",
   "link": "/news/mls-playoffs-2026-nashville-inter-miami-eliminated"
 },
-{
-  "id": 1051,
-  "title": "MLS’s New Playoff Format Could Finally Deliver the Kind of Drama European Fans Take for Granted",
-  "author": "Mio Ristić",
-  "date": "2026-11-26",
-  "excerpt": "MLS’s expected 2027-28 playoff format could bring two-legged ties, higher stakes and a new level of postseason drama. Here is why the changes could make the league more compelling.",
-  "imageUrl": "https://images.mlssoccer.com/image/private/t_editorial_landscape_8_desktop_mobile/mls/ydvfoajxnvln9pmluznz.jpg",
-  "link": "/news/mls-new-playoff-format-european-style-drama-2027"
-},
-  
+
 
   
  
