@@ -21,7 +21,7 @@ const ACCENT = '#1d4ed8';
 const heroItems = [
 
 {
-  "title": "2026 MLS US Best XI",
+  "title": "2026 MLS Best 11",
   "subtitle": "US11 selects the 11 standout American players of the 2026 MLS season in a 4-3-3 formation.",
   "image": "https://assets.goal.com/images/v3/getty-2307195619/crop/MM5DINBVGY5DENJQG45G433XMU5DAORSGAYQ====/GettyImages-2307195619.jpg?quality=60&auto=webp&format=pjpg&width=2160",
   "link": "/news/2026-mls-us-best-xi-american-players",
@@ -87,7 +87,7 @@ const blogPosts: Post[] = [
 
 {
   "id": 1053,
-  "title": "2026 MLS US Best XI: The Best American Players of the Season",
+  "title": "2026 MLS Best 11: The Best Players of the Season",
   "author": "Mio Ristić",
   "date": "2026-12-02",
   "excerpt": "US11 presents its independent 2026 MLS US Best XI, selecting 11 standout American players in a 4-3-3 formation, from goalkeeper Brian Schwake to attacking talents Josh Sargent, Julian Hall and Brian White.",

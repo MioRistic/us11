@@ -15,7 +15,7 @@ const Blog = () => {
 
 {
   "id": 1053,
-  "title": "2026 MLS US Best XI: The Best American Players of the Season",
+  "title": "2026 MLS US Best XI: The Best Players of the Season",
   "author": "Mio Ristić",
   "date": "2026-12-02",
   "excerpt": "US11 presents its independent 2026 MLS US Best XI, selecting 11 standout American players in a 4-3-3 formation, from goalkeeper Brian Schwake to attacking talents Josh Sargent, Julian Hall and Brian White.",
