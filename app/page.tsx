@@ -119,15 +119,7 @@ const blogPosts: Post[] = [
   "imageUrl": "https://assets.goal.com/images/v3/getty-2202904445/crop/MM5DGMJWHA5DCNZYGI5G433XMU5DIMBVHI3DSOA=/GettyImages-2202904445.jpg?auto=webp&format=pjpg&width=3840&quality=60",
   "link": "/news/vancouver-whitecaps-future-sacramento-relocation-talks"
 },
-{
-  "id": 1053,
-  "title": "2026 MLS Best 11: The Best Players of the Season",
-  "author": "Mio Ristić",
-  "date": "2026-12-02",
-  "excerpt": "US11 presents its independent 2026 MLS US Best XI, selecting 11 standout American players in a 4-3-3 formation, from goalkeeper Brian Schwake to attacking talents Josh Sargent, Julian Hall and Brian White.",
-  "imageUrl": "https://assets.goal.com/images/v3/getty-2307195619/crop/MM5DINBVGY5DENJQG45G433XMU5DAORSGAYQ====/GettyImages-2307195619.jpg?quality=60&auto=webp&format=pjpg&width=2160",
-  "link": "/news/2026-mls-us-best-xi-american-players"
-},
+
 
 
 
