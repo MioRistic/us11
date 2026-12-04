@@ -15,6 +15,17 @@ const Blog = () => {
 
 
 
+
+  {
+    "id": 1056,
+    "title": "Matt Freese Is Training With Palermo. The Real Value Might Be Off the Field",
+    "author": "Mio Ristić",
+    "date": "2026-12-04",
+    "category": "MLS",
+    "excerpt": "NYCFC goalkeeper Matt Freese is spending part of his offseason training with Palermo. The temporary arrangement offers a different environment ahead of his return to New York in January.",
+    "imageUrl": "https://assets.goal.com/images/v3/getty-2222812294/crop/MM5DKMBQHE5DEOBRHA5G433XMU5DAORSGU4A====/GettyImages-2222812294.jpg?auto=webp&format=pjpg&width=2048&quality=60",
+    "slug": "matt-freese-palermo-training-nycfc"
+  },
   {
     "id": 1055,
     "title": "The Road to MLS Cup Just Got Wider: LAFC’s Son Falls Silent, New England Finds Late Magic",

@@ -22,6 +22,17 @@ const heroItems = [
 
 
 
+
+  {
+    "title": "Matt Freese Is Training With Palermo",
+    "subtitle": "Why the NYCFC goalkeeper’s Italian offseason experience could matter beyond the training ground.",
+    "image": "https://assets.goal.com/images/v3/getty-2222812294/crop/MM5DKMBQHE5DEOBRHA5G433XMU5DAORSGU4A====/GettyImages-2222812294.jpg?auto=webp&format=pjpg&width=2048&quality=60",
+    "link": "/news/matt-freese-palermo-training-nycfc",
+    "external": false,
+    "cta": "Read More"
+  },
+
+
   {
     "title": "The Road to MLS Cup Just Got Wider",
     "subtitle": "Son’s quiet exit and Carles Gil’s late magic reshape the 2026 MLS Cup Playoffs.",
@@ -38,15 +49,7 @@ const heroItems = [
   "external": false,
   "cta": "Read the full story"
 },
-{
-  "title": "2026 MLS Best 11",
-  "subtitle": "US11 selects the 11 standout American players of the 2026 MLS season in a 4-3-3 formation.",
-  "image": "https://assets.goal.com/images/v3/getty-2307195619/crop/MM5DINBVGY5DENJQG45G433XMU5DAORSGAYQ====/GettyImages-2307195619.jpg?quality=60&auto=webp&format=pjpg&width=2160",
-  "link": "/news/2026-mls-us-best-xi-american-players",
-  "external": false,
-  "cta": "Read the full story"
-}
-,
+
 
   {
   "title": "MLS Store Black Friday Deals 2026",
@@ -89,7 +92,15 @@ const staffPicks = [
 
 const blogPosts: Post[] = [
 
-
+{
+    "id": 1056,
+    "title": "Matt Freese Is Training With Palermo. The Real Value Might Be Off the Field",
+    "author": "Mio Ristić",
+    "date": "2026-12-04",
+    "excerpt": "NYCFC goalkeeper Matt Freese is spending part of his offseason training with Palermo. The temporary arrangement offers a different environment ahead of his return to New York in January.",
+    "imageUrl": "https://assets.goal.com/images/v3/getty-2222812294/crop/MM5DKMBQHE5DEOBRHA5G433XMU5DAORSGU4A====/GettyImages-2222812294.jpg?auto=webp&format=pjpg&width=2048&quality=60",
+    "link": "/news/matt-freese-palermo-training-nycfc"
+  },
     {
     "id": 1055,
     "title": "The Road to MLS Cup Just Got Wider: LAFC’s Son Falls Silent, New England Finds Late Magic",
