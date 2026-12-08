@@ -23,6 +23,16 @@ const heroItems = [
 
 
 
+
+  {
+    "title": "Robbie Keane Is a Finalist for the NYCFC Job",
+    "subtitle": "His MLS experience and recent title-winning record in Europe make him an intriguing candidate for New York.",
+    "image": "https://i.ibb.co/xqPfjv0s/4747263-4-org-Getty-Images-2195554596.jpg",
+    "link": "/news/robbie-keane-nycfc-head-coach-finalist",
+    "external": false,
+    "cta": "Read More"
+  }
+,
   {
     "title": "Matt Freese Is Training With Palermo",
     "subtitle": "Why the NYCFC goalkeeper’s Italian offseason experience could matter beyond the training ground.",
@@ -41,14 +51,6 @@ const heroItems = [
     "external": false,
     "cta": "Read the full story"
   },
-{
-  "title": "Vancouver Whitecaps’ Future Is Uncertain",
-  "subtitle": "Sacramento emerges as the leading relocation option as the Whitecaps' ownership search continues.",
-  "image": "https://assets.goal.com/images/v3/getty-2202904445/crop/MM5DGMJWHA5DCNZYGI5G433XMU5DIMBVHI3DSOA=/GettyImages-2202904445.jpg?auto=webp&format=pjpg&width=3840&quality=60",
-  "link": "/news/vancouver-whitecaps-future-sacramento-relocation-talks",
-  "external": false,
-  "cta": "Read the full story"
-},
 
 
   {
@@ -92,6 +94,15 @@ const staffPicks = [
 
 const blogPosts: Post[] = [
 
+    {
+    "id": 1057,
+    "title": "Robbie Keane Is a Finalist for the NYCFC Job. The Fit Is Clearer Than It First Appears",
+    "author": "Mio Ristić",
+    "date": "2026-12-08",
+    "excerpt": "Robbie Keane has reached the final stage of NYCFC’s coaching search. His MLS experience with LA Galaxy and recent titles in Israel and Hungary make him an intriguing candidate.",
+    "imageUrl": "https://i.ibb.co/xqPfjv0s/4747263-4-org-Getty-Images-2195554596.jpg",
+    "link": "/news/robbie-keane-nycfc-head-coach-finalist"
+  },
 {
     "id": 1056,
     "title": "Matt Freese Is Training With Palermo. The Real Value Might Be Off the Field",
@@ -110,15 +121,6 @@ const blogPosts: Post[] = [
     "imageUrl": "https://assets.goal.com/images/v3/getty-2291591608/crop/MM5DIMBQGM5DEMRVGI5G433XMU5DKMJXHIZDKMY=/GettyImages-2291591608.jpg?quality=60&auto=webp&format=pjpg&width=1920",
     "link": "/news/mls-cup-playoffs-road-wider-son-gil-new-england"
   },
-{
-  "id": 1054,
-  "title": "Vancouver Whitecaps’ Future Is Uncertain: Sacramento Leads Relocation Talks as Sale Drags On",
-  "author": "Mio Ristić",
-  "date": "2026-12-03",
-  "excerpt": "The Vancouver Whitecaps remain for sale nearly two years later. With Sacramento emerging as the leading relocation option, the club faces a defining period amid ongoing ownership and stadium uncertainty.",
-  "imageUrl": "https://assets.goal.com/images/v3/getty-2202904445/crop/MM5DGMJWHA5DCNZYGI5G433XMU5DIMBVHI3DSOA=/GettyImages-2202904445.jpg?auto=webp&format=pjpg&width=3840&quality=60",
-  "link": "/news/vancouver-whitecaps-future-sacramento-relocation-talks"
-},
 
 
 

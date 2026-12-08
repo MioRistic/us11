@@ -16,6 +16,17 @@ const Blog = () => {
 
 
 
+
+  {
+    "id": 1057,
+    "title": "Robbie Keane Is a Finalist for the NYCFC Job. The Fit Is Clearer Than It First Appears",
+    "author": "Mio Ristić",
+    "date": "2026-12-08",
+    "category": "MLS",
+    "excerpt": "Robbie Keane has reached the final stage of NYCFC’s coaching search. His MLS experience with LA Galaxy and recent titles in Israel and Hungary make him an intriguing candidate.",
+    "imageUrl": "https://i.ibb.co/xqPfjv0s/4747263-4-org-Getty-Images-2195554596.jpg",
+    "slug": "robbie-keane-nycfc-head-coach-finalist"
+  },
   {
     "id": 1056,
     "title": "Matt Freese Is Training With Palermo. The Real Value Might Be Off the Field",
