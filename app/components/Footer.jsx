@@ -1,40 +1,13 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
 import Script from 'next/script';
 import { FaYoutube, FaInstagram, FaFacebook, FaTiktok, FaTwitter, FaLinkedin, FaSun, FaMoon } from 'react-icons/fa';
 
 const Footer = () => {
-  const [darkMode, setDarkMode] = useState(false);
-
-  // Postavljanje dark mode-a pri učitavanju
-  useEffect(() => {
-    const savedTheme = localStorage.getItem('theme');
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-    const isDark = savedTheme === 'dark' || (!savedTheme && prefersDark);
-
-    setDarkMode(isDark);
-
-    if (isDark) {
-      document.documentElement.classList.add('dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-    }
-  }, []);
-
-  // Toggle funkcija
   const toggleDarkMode = () => {
-    const newDarkMode = !darkMode;
-    setDarkMode(newDarkMode);
-
-    if (newDarkMode) {
-      document.documentElement.classList.add('dark');
-      localStorage.setItem('theme', 'dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-      localStorage.setItem('theme', 'light');
-    }
+    const newDarkMode = document.documentElement.dataset.theme !== 'dark';
+    document.documentElement.dataset.theme = newDarkMode ? 'dark' : 'light';
+    localStorage.setItem('theme', newDarkMode ? 'dark' : 'light');
   };
 
   return (
@@ -71,9 +44,11 @@ const Footer = () => {
               onClick={toggleDarkMode}
               className="flex items-center justify-center w-9 h-9 rounded-full hover:bg-white/10 transition-colors"
               aria-label="Toggle dark mode"
+              title="Toggle dark mode"
               suppressHydrationWarning={true}
             >
-              {darkMode ? <FaSun size={20} /> : <FaMoon size={20} />}
+              <FaSun className="theme-toggle-sun" size={20} />
+              <FaMoon className="theme-toggle-moon" size={20} />
             </button>
           </div>
         </div>

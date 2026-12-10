@@ -50,6 +50,15 @@ const items: CategoryItem[] = [
 
 const blogPosts: BlogPost[] = [
   {
+    "id": 1059,
+    "title": "MLS Store eGift Cards ($10–$500): The Complete Team-by-Team Guide for 2026",
+    "author": "Mio Ristić",
+    "date": "2026-12-10",
+    "excerpt": "The full list of official MLS Store eGift Cards for every team plus general options. $10 to $500, instant email delivery, never expires.",
+    "imageUrl": "https://images.footballfanatics.com/mls-store-egift-card-$10-$500_pi3650000_ff_3650365-4c62b70101cb284e7101_full.jpg?_hv=2",
+    "slug": "mls-store-egift-cards-2026"
+  },
+  {
   "id": 1052,
   "title": "MLS Store Black Friday Deals 2026: Best MLS Jerseys, Shirts and Gifts",
   "author": "Mio Ristić",

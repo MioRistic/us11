@@ -1,22 +1,128 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
   --background: #ffffff;
   --foreground: #171717;
-  color-scheme: light; /* FORSIRA LIGHT MODE U BROWSERU */
+  --surface: #ffffff;
+  --surface-raised: #f4f4f5;
+  --border: #e4e4e7;
+  --muted: #71717a;
+  --accent: #be123c;
 }
 
-/* Komentarisano da se ne menja boja u dark mode-u
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #121212;
+  --foreground: #f4f4f5;
+  --surface: #1e1e1e;
+  --surface-raised: #27272a;
+  --border: #3f3f46;
+  --muted: #a1a1aa;
+  --accent: #fb7185;
 }
-*/
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.theme-toggle-moon {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-toggle-moon {
+  display: block;
+}
+
+:root[data-theme="light"] .theme-toggle-sun {
+  display: none;
+}
+
+html[data-theme="dark"] .site-content {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+html[data-theme="dark"] .site-content [class~="bg-white"],
+html[data-theme="dark"] .site-content [class~="bg-black"],
+html[data-theme="dark"] .site-content [class~="bg-gray-50"],
+html[data-theme="dark"] .site-content [class~="bg-gray-100"],
+html[data-theme="dark"] .site-content [class~="bg-gray-200"],
+html[data-theme="dark"] .site-content [class~="bg-gray-300"],
+html[data-theme="dark"] .site-content [class~="bg-zinc-50"],
+html[data-theme="dark"] .site-content [class~="bg-zinc-100"],
+html[data-theme="dark"] .site-content [class~="bg-zinc-200"],
+html[data-theme="dark"] .site-content [class~="bg-zinc-300"],
+html[data-theme="dark"] .site-content [class~="bg-neutral-50"],
+html[data-theme="dark"] .site-content [class~="bg-neutral-100"],
+html[data-theme="dark"] .site-content [class~="bg-neutral-200"],
+html[data-theme="dark"] .site-content [class~="bg-neutral-300"],
+html[data-theme="dark"] .site-content [class~="bg-stone-50"],
+html[data-theme="dark"] .site-content [class~="bg-stone-100"],
+html[data-theme="dark"] .site-content [class~="bg-stone-200"],
+html[data-theme="dark"] .site-content [class~="bg-stone-300"],
+html[data-theme="dark"] .site-content [class~="bg-slate-50"],
+html[data-theme="dark"] .site-content [class~="bg-slate-100"],
+html[data-theme="dark"] .site-content [class~="bg-slate-200"],
+html[data-theme="dark"] .site-content [class~="bg-slate-300"],
+html[data-theme="dark"] .site-content [class*="bg-[#f"],
+html[data-theme="dark"] .site-content [class*="bg-[#e"] {
+  background-color: var(--surface) !important;
+}
+
+html[data-theme="dark"] .site-content [class~="text-black"],
+html[data-theme="dark"] .site-content [class~="text-gray-700"],
+html[data-theme="dark"] .site-content [class~="text-gray-800"],
+html[data-theme="dark"] .site-content [class~="text-gray-900"],
+html[data-theme="dark"] .site-content [class~="text-zinc-700"],
+html[data-theme="dark"] .site-content [class~="text-zinc-800"],
+html[data-theme="dark"] .site-content [class~="text-zinc-900"],
+html[data-theme="dark"] .site-content [class~="text-neutral-700"],
+html[data-theme="dark"] .site-content [class~="text-neutral-800"],
+html[data-theme="dark"] .site-content [class~="text-neutral-900"],
+html[data-theme="dark"] .site-content [class~="text-slate-700"],
+html[data-theme="dark"] .site-content [class~="text-slate-800"],
+html[data-theme="dark"] .site-content [class~="text-slate-900"],
+html[data-theme="dark"] .site-content [class*="text-[#020617]"],
+html[data-theme="dark"] .site-content [class*="text-[#000"],
+html[data-theme="dark"] .site-content [class*="text-[#111"],
+html[data-theme="dark"] .site-content [class*="text-[#1"] {
+  color: var(--foreground) !important;
+}
+
+html[data-theme="dark"] .site-content [class~="text-gray-500"],
+html[data-theme="dark"] .site-content [class~="text-gray-600"],
+html[data-theme="dark"] .site-content [class~="text-zinc-500"],
+html[data-theme="dark"] .site-content [class~="text-zinc-600"],
+html[data-theme="dark"] .site-content [class~="text-neutral-500"],
+html[data-theme="dark"] .site-content [class~="text-neutral-600"],
+html[data-theme="dark"] .site-content [class~="text-slate-500"],
+html[data-theme="dark"] .site-content [class~="text-slate-600"] {
+  color: var(--muted) !important;
+}
+
+html[data-theme="dark"] .site-content [class~="border-gray-100"],
+html[data-theme="dark"] .site-content [class~="border-gray-200"],
+html[data-theme="dark"] .site-content [class~="border-gray-300"],
+html[data-theme="dark"] .site-content [class~="border-zinc-100"],
+html[data-theme="dark"] .site-content [class~="border-zinc-200"],
+html[data-theme="dark"] .site-content [class~="border-zinc-300"],
+html[data-theme="dark"] .site-content [class~="border-neutral-100"],
+html[data-theme="dark"] .site-content [class~="border-neutral-200"],
+html[data-theme="dark"] .site-content [class~="border-neutral-300"],
+html[data-theme="dark"] .site-content [class~="border-slate-100"],
+html[data-theme="dark"] .site-content [class~="border-slate-200"],
+html[data-theme="dark"] .site-content [class~="border-slate-300"] {
+  border-color: var(--border) !important;
+}
+
+html[data-theme="dark"] .site-content a:not([class*="bg-"]) {
+  color: #93c5fd !important;
 }

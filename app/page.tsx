@@ -22,8 +22,22 @@ const heroItems = [
 
 
 
-
-
+{
+    "title": "MLS Store eGift Cards ($10–$500)",
+    "subtitle": "The complete team-by-team guide for 2026. Instant delivery, never expires.",
+    "image": "https://images.footballfanatics.com/mls-store-egift-card-$10-$500_pi3650000_ff_3650365-4c62b70101cb284e7101_full.jpg?_hv=2",
+    "link": "/blog/mls-store-egift-cards-2026",
+    "external": false,
+    "cta": "Read More"
+  },
+{
+    "title": "Müller Did Not Call for Relegation",
+    "subtitle": "He just described what its absence feels like in MLS. The reaction turned it into something else.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE7xvnb4085TDLIpIkuNKwWIKmz5tzzy4_nF2xh9Aa4w&s=10",
+    "link": "/news/thomas-muller-mls-relegation-comments",
+    "external": false,
+    "cta": "Read More"
+  },
   {
     "title": "Robbie Keane Is a Finalist for the NYCFC Job",
     "subtitle": "His MLS experience and recent title-winning record in Europe make him an intriguing candidate for New York.",
@@ -41,28 +55,6 @@ const heroItems = [
     "external": false,
     "cta": "Read More"
   },
-
-
-  {
-    "title": "The Road to MLS Cup Just Got Wider",
-    "subtitle": "Son’s quiet exit and Carles Gil’s late magic reshape the 2026 MLS Cup Playoffs.",
-    "image": "https://assets.goal.com/images/v3/getty-2291591608/crop/MM5DIMBQGM5DEMRVGI5G433XMU5DKMJXHIZDKMY=/GettyImages-2291591608.jpg?quality=60&auto=webp&format=pjpg&width=1920",
-    "link": "/news/mls-cup-playoffs-road-wider-son-gil-new-england",
-    "external": false,
-    "cta": "Read the full story"
-  },
-
-
-  {
-  "title": "MLS Store Black Friday Deals 2026",
-  "subtitle": "Discover the best Black Friday discounts on MLS jerseys, Messi and Son Heung-Min merchandise, jackets and official club gear.",
-  "image": "https://www.mlsstore.com/content/ws/all/7e1f01c4-fec9-474d-aff5-257e0577bbe4__2400X750.jpg?w=2400",
-  "link": "/blog/mls-store-black-friday-deals-2026",
-  "external": false,
-  "cta": "Shop the Best Deals"
-},
-
-
 
   {
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",
@@ -93,7 +85,15 @@ const staffPicks = [
 ];
 
 const blogPosts: Post[] = [
-
+{
+    "id": 1058,
+    "title": "Müller Did Not Call for Relegation. He Just Described What Its Absence Feels Like",
+    "author": "Mio Ristić",
+    "date": "2026-12-10",
+    "excerpt": "Thomas Müller’s comments about pressure in MLS were observational, not a call for promotion and relegation. The reaction treated them as something else.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE7xvnb4085TDLIpIkuNKwWIKmz5tzzy4_nF2xh9Aa4w&s=10",
+    "link": "/news/thomas-muller-mls-relegation-comments"
+  },
     {
     "id": 1057,
     "title": "Robbie Keane Is a Finalist for the NYCFC Job. The Fit Is Clearer Than It First Appears",
@@ -112,15 +112,7 @@ const blogPosts: Post[] = [
     "imageUrl": "https://assets.goal.com/images/v3/getty-2222812294/crop/MM5DKMBQHE5DEOBRHA5G433XMU5DAORSGU4A====/GettyImages-2222812294.jpg?auto=webp&format=pjpg&width=2048&quality=60",
     "link": "/news/matt-freese-palermo-training-nycfc"
   },
-    {
-    "id": 1055,
-    "title": "The Road to MLS Cup Just Got Wider: LAFC’s Son Falls Silent, New England Finds Late Magic",
-    "author": "Mio Ristić",
-    "date": "2026-12-03",
-    "excerpt": "St. Louis eliminated LAFC after keeping Son Heung-min quiet, while Carles Gil’s 89th-minute free kick sent New England past Philadelphia and into the MLS Cup Playoffs’ final eight.",
-    "imageUrl": "https://assets.goal.com/images/v3/getty-2291591608/crop/MM5DIMBQGM5DEMRVGI5G433XMU5DKMJXHIZDKMY=/GettyImages-2291591608.jpg?quality=60&auto=webp&format=pjpg&width=1920",
-    "link": "/news/mls-cup-playoffs-road-wider-son-gil-new-england"
-  },
+ 
 
 
 

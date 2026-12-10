@@ -16,7 +16,16 @@ const Blog = () => {
 
 
 
-
+    {
+    "id": 1058,
+    "title": "Müller Did Not Call for Relegation. He Just Described What Its Absence Feels Like",
+    "author": "Mio Ristić",
+    "date": "2026-12-10",
+    "category": "MLS",
+    "excerpt": "Thomas Müller’s comments about pressure in MLS were observational, not a call for promotion and relegation. The reaction treated them as something else.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE7xvnb4085TDLIpIkuNKwWIKmz5tzzy4_nF2xh9Aa4w&s=10",
+    "slug": "thomas-muller-mls-relegation-comments"
+  },
   {
     "id": 1057,
     "title": "Robbie Keane Is a Finalist for the NYCFC Job. The Fit Is Clearer Than It First Appears",
