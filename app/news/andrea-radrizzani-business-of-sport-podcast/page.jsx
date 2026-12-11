@@ -153,7 +153,24 @@ export default function AndreaRadrizzaniBusinessOfSport() {
           <h2 className="text-2xl md:text-3xl font-bold mt-12 mb-5 text-[#020617]">
             An Investor’s View of Quality
           </h2>
-
+          {/* Quote Block – Radrizzani on MLS */}
+<blockquote className="border-l-4 border-black pl-6 my-10 py-2">
+  <p className="text-xl md:text-2xl font-medium leading-relaxed text-[#020617] mb-4">
+    “MLS doesn’t lack infrastructure or brands. What it lacks is quality players — not one or two big names like Beckham or Ibrahimović, but a large influx of good players in their prime, between 22 and 26, or even younger.
+  </p>
+  <p className="text-xl md:text-2xl font-medium leading-relaxed text-[#020617] mb-4">
+    Before the pandemic I spoke with Don Garber and proposed creating a fund that would bring in around 100 internationals and top players, working with the biggest agencies. That kind of influx could take MLS media rights from around $200 million to $1.5 billion or more. There’s no reason MLS should be behind Serie A in media value.
+  </p>
+  <p className="text-xl md:text-2xl font-medium leading-relaxed text-[#020617] mb-4">
+    The United States has excellent infrastructure, the English language, good schools, and globally known cities — New York, Los Angeles, Miami, Seattle, Vegas. For players and their families that is often more attractive than smaller European cities.
+  </p>
+  <p className="text-xl md:text-2xl font-medium leading-relaxed text-[#020617]">
+    People watch Hollywood movies when the actors are good. Bringing in five players changes nothing. Bringing in 100 to 150 good players means almost every club has quality, and then the audience starts following the league.”
+  </p>
+  <footer className="mt-4 text-sm text-gray-500 font-medium">
+    — Andrea Radrizzani, Business of Sport podcast (Episode 149)
+  </footer>
+</blockquote>
           <p>
             What makes Radrizzani interesting beyond that personal story is how he consistently frames football as a commercial product rather than simply a sporting one.
           </p>
