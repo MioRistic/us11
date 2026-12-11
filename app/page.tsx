@@ -21,7 +21,14 @@ const ACCENT = '#1d4ed8';
 const heroItems = [
 
 
-
+{
+    "title": "Andrea Radrizzani Thinks Like an Investor",
+    "subtitle": "The former Leeds owner appeared on the Business of Sport podcast. His view of football is still more commercial than sporting.",
+    "image": "/images/radrizzani.jpg",
+    "link": "/news/andrea-radrizzani-business-of-sport-podcast",
+    "external": false,
+    "cta": "Read More"
+  },
 {
     "title": "MLS Store eGift Cards ($10–$500)",
     "subtitle": "The complete team-by-team guide for 2026. Instant delivery, never expires.",
@@ -47,14 +54,6 @@ const heroItems = [
     "cta": "Read More"
   }
 ,
-  {
-    "title": "Matt Freese Is Training With Palermo",
-    "subtitle": "Why the NYCFC goalkeeper’s Italian offseason experience could matter beyond the training ground.",
-    "image": "https://assets.goal.com/images/v3/getty-2222812294/crop/MM5DKMBQHE5DEOBRHA5G433XMU5DAORSGU4A====/GettyImages-2222812294.jpg?auto=webp&format=pjpg&width=2048&quality=60",
-    "link": "/news/matt-freese-palermo-training-nycfc",
-    "external": false,
-    "cta": "Read More"
-  },
 
   {
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",
