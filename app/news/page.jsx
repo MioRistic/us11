@@ -23,7 +23,7 @@ const Blog = () => {
     "category": "MLS",
     "excerpt": "The former Leeds owner appeared on the Business of Sport podcast. His view of football is still more commercial than sporting.",
     "imageUrl": "/images/radrizzani.jpg",
-    "link": "/news/andrea-radrizzani-business-of-sport-podcast"
+    "slug": "andrea-radrizzani-business-of-sport-podcast"
   },
     {
     "id": 1058,
