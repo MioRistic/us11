@@ -33,7 +33,7 @@ const heroItems = [
 {
     "title": "Müller Did Not Call for Relegation",
     "subtitle": "He just described what its absence feels like in MLS. The reaction turned it into something else.",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE7xvnb4085TDLIpIkuNKwWIKmz5tzzy4_nF2xh9Aa4w&s=10",
+    "image": "https://assets.goal.com/images/v3/getty-2288009581/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2288009581.jpg?auto=webp&format=pjpg&width=2048&quality=60",
     "link": "/news/thomas-muller-mls-relegation-comments",
     "external": false,
     "cta": "Read More"
