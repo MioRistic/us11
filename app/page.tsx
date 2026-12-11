@@ -85,6 +85,15 @@ const staffPicks = [
 ];
 
 const blogPosts: Post[] = [
+  {
+    "id": 1060,
+    "title": "Andrea Radrizzani Thinks Like an Investor. That Is the Useful Part of His Latest Comments.",
+    "author": "Mio Ristić",
+    "date": "2026-12-11",
+    "excerpt": "The former Leeds owner appeared on the Business of Sport podcast. His view of football is still more commercial than sporting.",
+    "imageUrl": "/images/radrizzani.jpg",
+    "link": "/news/andrea-radrizzani-business-of-sport-podcast"
+  },
 {
     "id": 1058,
     "title": "Müller Did Not Call for Relegation. He Just Described What Its Absence Feels Like",
@@ -103,16 +112,6 @@ const blogPosts: Post[] = [
     "imageUrl": "https://i.ibb.co/xqPfjv0s/4747263-4-org-Getty-Images-2195554596.jpg",
     "link": "/news/robbie-keane-nycfc-head-coach-finalist"
   },
-{
-    "id": 1056,
-    "title": "Matt Freese Is Training With Palermo. The Real Value Might Be Off the Field",
-    "author": "Mio Ristić",
-    "date": "2026-12-04",
-    "excerpt": "NYCFC goalkeeper Matt Freese is spending part of his offseason training with Palermo. The temporary arrangement offers a different environment ahead of his return to New York in January.",
-    "imageUrl": "https://assets.goal.com/images/v3/getty-2222812294/crop/MM5DKMBQHE5DEOBRHA5G433XMU5DAORSGU4A====/GettyImages-2222812294.jpg?auto=webp&format=pjpg&width=2048&quality=60",
-    "link": "/news/matt-freese-palermo-training-nycfc"
-  },
- 
 
 
 

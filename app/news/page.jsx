@@ -15,7 +15,16 @@ const Blog = () => {
 
 
 
-
+{
+    "id": 1060,
+    "title": "Andrea Radrizzani Thinks Like an Investor. That Is the Useful Part of His Latest Comments.",
+    "author": "Mio Ristić",
+    "date": "2026-12-11",
+    "category": "MLS",
+    "excerpt": "The former Leeds owner appeared on the Business of Sport podcast. His view of football is still more commercial than sporting.",
+    "imageUrl": "/images/radrizzani.jpg",
+    "link": "/news/andrea-radrizzani-business-of-sport-podcast"
+  },
     {
     "id": 1058,
     "title": "Müller Did Not Call for Relegation. He Just Described What Its Absence Feels Like",
