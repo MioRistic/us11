@@ -49,6 +49,15 @@ const items: CategoryItem[] = [
 ];
 
 const blogPosts: BlogPost[] = [
+//   {
+//   "id": 1061,
+//   "title": "8 Vintage MLS and USMNT Shirts That Still Tell the Story of American Soccer",
+//   "author": "Mio Ristić",
+//   "date": "December 11, 2026",
+//   "excerpt": "In collaboration with Classic Football Shirts. A look at eight vintage kits that capture key moments in MLS and USMNT history, from the 1994 World Cup to Beckham’s Galaxy years.",
+//   "imageUrl": "/images/beckham1.jpg",
+//   "slug": "vintage-mls-usmnt-shirts"
+// },
   {
     "id": 1059,
     "title": "MLS Store eGift Cards ($10–$500): The Complete Team-by-Team Guide for 2026",

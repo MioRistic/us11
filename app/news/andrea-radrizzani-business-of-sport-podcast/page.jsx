@@ -14,10 +14,10 @@ export default function AndreaRadrizzaniBusinessOfSport() {
   const [copied, setCopied] = useState(false);
 
   const articleUrl =
-    'https://www.us11fc.com/news/andrea-radrizzani-business-of-sport-podcast';
+    'https://www.us11fc.com/news/andrea-radrizzani-mls-investor-logic';
 
   const shareText =
-    'Andrea Radrizzani Thinks Like an Investor. That Is the Useful Part of His Latest Comments.';
+    'Andrea Radrizzani’s Investor Logic and What It Means for MLS';
 
   const handleCopy = async () => {
     try {
@@ -40,11 +40,11 @@ export default function AndreaRadrizzaniBusinessOfSport() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight mb-6">
-            Andrea Radrizzani Thinks Like an Investor. That Is the Useful Part of His Latest Comments.
+            Andrea Radrizzani’s Investor Logic and What It Means for MLS
           </h1>
 
           <p className="text-xl md:text-2xl text-[#475569] leading-relaxed mb-7">
-            The former Leeds owner appeared on the Business of Sport podcast. His view of football is still more commercial than sporting.
+            The former Leeds owner appeared on the Business of Sport podcast. His commercial view of football raises useful questions for MLS.
           </p>
 
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-y border-gray-200 py-5">
@@ -106,7 +106,7 @@ export default function AndreaRadrizzaniBusinessOfSport() {
           </div>
         </header>
 
-        {/* Hero Image – LOCAL */}
+        {/* Hero Image */}
         <figure className="relative w-full rounded-3xl overflow-hidden shadow-md mb-10 aspect-[16/9]">
           <Image
             src="/images/radrizzani.jpg"
@@ -116,7 +116,7 @@ export default function AndreaRadrizzaniBusinessOfSport() {
             priority
           />
           <figcaption className="absolute bottom-0 right-0 bg-black/70 text-white text-xs px-3 py-2 rounded-tl-lg">
-            Business of Sport
+            Getty
           </figcaption>
         </figure>
 
@@ -132,12 +132,23 @@ export default function AndreaRadrizzaniBusinessOfSport() {
           </p>
 
           <h2 className="text-2xl md:text-3xl font-bold mt-12 mb-5 text-[#020617]">
-            Getty Images
+            The Business of Sport Interview
           </h2>
 
           <p>
             This month he appeared on the <em>Business of Sport</em> podcast (Episode 149, December 8). The conversation focused primarily on the personal and financial cost of owning a historic English club, the decisions that led to relegation at Leeds, and why he eventually sold. He was unusually open about the mental toll of the job and acknowledged that selling when he did was, in hindsight, a mistake from a business perspective.
           </p>
+
+          <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-md my-8">
+            <iframe
+              className="absolute top-0 left-0 w-full h-full"
+              src="https://www.youtube.com/embed/OJXxANv3nxE"
+              title="Andrea Radrizzani on the Business of Sport"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+            ></iframe>
+          </div>
 
           <h2 className="text-2xl md:text-3xl font-bold mt-12 mb-5 text-[#020617]">
             An Investor’s View of Quality
@@ -166,26 +177,6 @@ export default function AndreaRadrizzaniBusinessOfSport() {
           <p>
             For a league still deciding how aggressively it wants to compete for prime-age talent, that distinction is worth keeping in mind.
           </p>
-
-          <h2 className="text-2xl md:text-3xl font-bold mt-12 mb-5 text-[#020617]">
-            Andrea Radrizzani on the Business of Sport
-          </h2>
-
-          <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-md my-8">
-            <iframe
-              className="absolute top-0 left-0 w-full h-full"
-              src="https://www.youtube.com/embed/OJXxANv3nxE"
-              title="Andrea Radrizzani on the Business of Sport"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-            ></iframe>
-          </div>
-
-          <p>
-            This month he appeared on the <em>Business of Sport</em> podcast (Episode 149, December 8). The conversation focused primarily on the personal and financial cost of owning a historic English club, the decisions that led to relegation at Leeds, and why he eventually sold. He was unusually open about the mental toll of the job and acknowledged that selling when he did was, in hindsight, a mistake from a business perspective.
-          </p>
-
 
         </section>
 

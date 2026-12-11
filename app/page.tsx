@@ -123,6 +123,15 @@ const blogPosts: Post[] = [
 ];
 
 const jerseysBlogPosts: Post[] = [
+//   {
+//   "id": 1061,
+//   "title": "8 Vintage MLS and USMNT Shirts That Still Tell the Story of American Soccer",
+//   "author": "Mio Ristić",
+//   "date": "December 11, 2026",
+//   "excerpt": "In collaboration with Classic Football Shirts. A look at eight vintage kits that capture key moments in MLS and USMNT history, from the 1994 World Cup to Beckham’s Galaxy years.",
+//   "imageUrl": "/images/beckham1.jpg",
+//   "link": "/blog/vintage-mls-usmnt-shirts"
+// },
   {
   "id": 1052,
   "title": "MLS Store Black Friday Deals 2026: Best MLS Jerseys, Shirts and Gifts",
@@ -141,15 +150,7 @@ const jerseysBlogPosts: Post[] = [
   "imageUrl": "https://www.mlsstore.com/content/ws/all/55bfdb35-a7c7-406b-9192-649a14ae0501__2400X1350.jpg",
   "link": "/blog/best-selling-mls-jerseys-2026"
 },
-  {
-  "id": 1035,
-  "title": "Peace Collective x Street Fighter x MLS: The Crossover Collection Worth Buying",
-  "author": "Mio Ristić",
-  "date": "October 29, 2026",
-  "excerpt": "Peace Collective teamed up with Street Fighter for an MLS lifestyle collection featuring Griezmann, Son Heung-min, Lewandowski and club designs. Tees, hoodies and more available now.",
-  "imageUrl": "https://i.postimg.cc/jSgdw8JN/Screenshot-2026-10-29-at-5-04-00-PM.png",
-  "link": "/blog/peace-collective-street-fighter-mls"
-},
+
 
   
  
