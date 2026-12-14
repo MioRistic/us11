@@ -14,6 +14,16 @@ const Blog = () => {
   const blogPosts = [
 
 
+{
+  "id": 1061,
+  "title": "Cavan Sullivan Makes History as USMNT Close 2026 With Dominant Win Over Jamaica",
+  "author": "Mio Ristić",
+  "date": "2026-12-14",
+  "category": "USMNT",
+  "excerpt": "Cavan Sullivan scored twice as the United States defeated Jamaica 4-0 in Fort Lauderdale, extending their winning streak to seven matches and giving Steve Cherundolo a perfect start as interim head coach.",
+  "imageUrl": "/images/usmnt-jamaica.webp",
+  "slug": "usmnt-cavan-sullivan-jamaica-win-2026"
+},
  {
   "id": 1059,
   "title": "Vancouver and New England Reach MLS Cup. One Club Is Trying to Finish the Job. The Other Is Still Waiting for Its First.",

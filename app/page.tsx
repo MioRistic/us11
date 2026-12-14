@@ -21,6 +21,14 @@ const ACCENT = '#1d4ed8';
 const heroItems = [
 
 {
+  "title": "Cavan Sullivan Makes History",
+  "subtitle": "The 17-year-old scored twice as the USMNT defeated Jamaica 4-0, closing 2026 with seven consecutive wins.",
+  "image": "/images/usmnt-jamaica.webp",
+  "link": "/news/usmnt-cavan-sullivan-jamaica-win-2026",
+  "external": false,
+  "cta": "Read More"
+},
+{
   "title": "Vancouver and New England Reach MLS Cup",
   "subtitle": "One club is trying to finish the job. The other is still waiting for its first.",
   "image": "/images/getty-muller.webp",
@@ -44,15 +52,7 @@ const heroItems = [
     "external": false,
     "cta": "Read More"
   },
-{
-    "title": "Müller Did Not Call for Relegation",
-    "subtitle": "He just described what its absence feels like in MLS. The reaction turned it into something else.",
-    "image": "https://assets.goal.com/images/v3/getty-2288009581/crop/MM5DKMBQGM5DEOBRGQ5G433XMU5DAORSGYYQ====/GettyImages-2288009581.jpg?auto=webp&format=pjpg&width=2048&quality=60",
-    "link": "/news/thomas-muller-mls-relegation-comments",
-    "external": false,
-    "cta": "Read More"
-  },
-  
+
 
   {
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",
@@ -84,6 +84,15 @@ const staffPicks = [
 
 const blogPosts: Post[] = [
   {
+  "id": 1061,
+  "title": "Cavan Sullivan Makes History as USMNT Close 2026 With Dominant Win Over Jamaica",
+  "author": "Mio Ristić",
+  "date": "2026-12-14",
+  "excerpt": "Cavan Sullivan scored twice as the United States defeated Jamaica 4-0 in Fort Lauderdale, extending their winning streak to seven matches and giving Steve Cherundolo a perfect start as interim head coach.",
+  "imageUrl": "/images/usmnt-jamaica.webp",
+  "link": "/news/usmnt-cavan-sullivan-jamaica-win-2026"
+},
+  {
   "id": 1059,
   "title": "Vancouver and New England Reach MLS Cup. One Club Is Trying to Finish the Job. The Other Is Still Waiting for Its First.",
   "author": "Mio Ristić",
@@ -101,16 +110,7 @@ const blogPosts: Post[] = [
     "imageUrl": "/images/radrizzani.jpg",
     "link": "/news/andrea-radrizzani-business-of-sport-podcast"
   },
-{
-    "id": 1058,
-    "title": "Müller Did Not Call for Relegation. He Just Described What Its Absence Feels Like",
-    "author": "Mio Ristić",
-    "date": "2026-12-10",
-    "excerpt": "Thomas Müller’s comments about pressure in MLS were observational, not a call for promotion and relegation. The reaction treated them as something else.",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE7xvnb4085TDLIpIkuNKwWIKmz5tzzy4_nF2xh9Aa4w&s=10",
-    "link": "/news/thomas-muller-mls-relegation-comments"
-  },
-    
+
 
 
 
