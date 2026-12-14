@@ -20,6 +20,14 @@ const ACCENT = '#1d4ed8';
 
 const heroItems = [
 
+  {
+  "title": "MLS Cup 2026 Final Tickets",
+  "subtitle": "Vancouver Whitecaps vs. New England Revolution: ticket prices, seating options and how to buy tickets for the final at BC Place.",
+  "image": "/logos/van-ne.png",
+  "link": "/blog/mls-cup-2026-tickets",
+  "external": false,
+  "cta": "Read More"
+},
 {
   "title": "Cavan Sullivan Makes History",
   "subtitle": "The 17-year-old scored twice as the USMNT defeated Jamaica 4-0, closing 2026 with seven consecutive wins.",
@@ -44,15 +52,6 @@ const heroItems = [
     "external": false,
     "cta": "Read More"
   },
-{
-    "title": "MLS Store eGift Cards ($10–$500)",
-    "subtitle": "The complete team-by-team guide for 2026. Instant delivery, never expires.",
-    "image": "https://images.footballfanatics.com/mls-store-egift-card-$10-$500_pi3650000_ff_3650365-4c62b70101cb284e7101_full.jpg?_hv=2",
-    "link": "/blog/mls-store-egift-cards-2026",
-    "external": false,
-    "cta": "Read More"
-  },
-
 
   {
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",

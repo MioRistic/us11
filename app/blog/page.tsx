@@ -49,6 +49,16 @@ const items: CategoryItem[] = [
 ];
 
 const blogPosts: BlogPost[] = [
+  {
+  "id": 1060,
+  "title": "MLS Cup 2026 Tickets: How to Buy Vancouver Whitecaps vs. New England Revolution Final Tickets",
+  "author": "Mio Ristić",
+  "date": "2026-12-14",
+
+  "excerpt": "Vancouver Whitecaps and New England Revolution meet at BC Place in the MLS Cup 2026 Final. Check ticket prices, seating options and where to buy tickets.",
+  "imageUrl": "/logos/van-ne.png",
+  "slug": "mls-cup-2026-tickets"
+},
 //   {
 //   "id": 1061,
 //   "title": "8 Vintage MLS and USMNT Shirts That Still Tell the Story of American Soccer",
