@@ -20,7 +20,14 @@ const ACCENT = '#1d4ed8';
 
 const heroItems = [
 
-
+{
+  "title": "Vancouver and New England Reach MLS Cup",
+  "subtitle": "One club is trying to finish the job. The other is still waiting for its first.",
+  "image": "/images/getty-muller.webp",
+  "link": "news/vancouver-new-england-mls-cup",
+  "external": false,
+  "cta": "Read More"
+},
 {
     "title": "Andrea Radrizzani Thinks Like an Investor",
     "subtitle": "The former Leeds owner appeared on the Business of Sport podcast. His view of football is still more commercial than sporting.",
@@ -45,15 +52,7 @@ const heroItems = [
     "external": false,
     "cta": "Read More"
   },
-  {
-    "title": "Robbie Keane Is a Finalist for the NYCFC Job",
-    "subtitle": "His MLS experience and recent title-winning record in Europe make him an intriguing candidate for New York.",
-    "image": "https://i.ibb.co/xqPfjv0s/4747263-4-org-Getty-Images-2195554596.jpg",
-    "link": "/news/robbie-keane-nycfc-head-coach-finalist",
-    "external": false,
-    "cta": "Read More"
-  }
-,
+  
 
   {
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",
@@ -85,6 +84,15 @@ const staffPicks = [
 
 const blogPosts: Post[] = [
   {
+  "id": 1059,
+  "title": "Vancouver and New England Reach MLS Cup. One Club Is Trying to Finish the Job. The Other Is Still Waiting for Its First.",
+  "author": "Mio Ristić",
+  "date": "2026-12-14",
+  "excerpt": "Vancouver Whitecaps are back in the MLS Cup final. New England Revolution are there for the sixth time. Only one of those stories ends with a trophy on Friday night at BC Place.",
+  "imageUrl": "/images/getty-muller.webp",
+  "link": "/news/vancouver-new-england-mls-cup"
+},
+  {
     "id": 1060,
     "title": "Andrea Radrizzani Thinks Like an Investor. That Is the Useful Part of His Latest Comments.",
     "author": "Mio Ristić",
@@ -102,15 +110,7 @@ const blogPosts: Post[] = [
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE7xvnb4085TDLIpIkuNKwWIKmz5tzzy4_nF2xh9Aa4w&s=10",
     "link": "/news/thomas-muller-mls-relegation-comments"
   },
-    {
-    "id": 1057,
-    "title": "Robbie Keane Is a Finalist for the NYCFC Job. The Fit Is Clearer Than It First Appears",
-    "author": "Mio Ristić",
-    "date": "2026-12-08",
-    "excerpt": "Robbie Keane has reached the final stage of NYCFC’s coaching search. His MLS experience with LA Galaxy and recent titles in Israel and Hungary make him an intriguing candidate.",
-    "imageUrl": "https://i.ibb.co/xqPfjv0s/4747263-4-org-Getty-Images-2195554596.jpg",
-    "link": "/news/robbie-keane-nycfc-head-coach-finalist"
-  },
+    
 
 
 

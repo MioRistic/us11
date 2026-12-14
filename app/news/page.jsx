@@ -14,7 +14,16 @@ const Blog = () => {
   const blogPosts = [
 
 
- 
+ {
+  "id": 1059,
+  "title": "Vancouver and New England Reach MLS Cup. One Club Is Trying to Finish the Job. The Other Is Still Waiting for Its First.",
+  "author": "Mio Ristić",
+  "date": "2026-12-14",
+  "category": "MLS",
+  "excerpt": "Vancouver Whitecaps are back in the MLS Cup final. New England Revolution are there for the sixth time. Only one of those stories ends with a trophy on Friday night at BC Place.",
+  "imageUrl": "/images/getty-muller.webp",
+  "slug": "vancouver-new-england-mls-cup"
+},
 {
     "id": 1060,
     "title": "Andrea Radrizzani Thinks Like an Investor. That Is the Useful Part of His Latest Comments.",
