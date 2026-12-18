@@ -15,6 +15,36 @@ const Blog = () => {
 
 
 {
+  "id": 1066,
+  "title": "New York City FC Hire Lee Johnson After Robbie Keane Talks Stall.",
+  "author": "Mio Ristić",
+  "date": "2026-12-18",
+  "category": "MLS",
+  "excerpt": "New York City FC appoint Lee Johnson as head coach after negotiations with Robbie Keane fail to produce an agreement. The former Lommel SK manager now faces the challenge of leading NYCFC into the 2027 MLS Sprint Season.",
+  "imageUrl": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18121320/GettyImages-2276147516-1024x683.jpg?width=1440&quality=70&auto=webp",
+  "slug": "nycfc-hire-lee-johnson"
+},
+{
+  "id": 1065,
+  "title": "Roberto Martínez Is the USMNT’s New Coach. It’s a Practical Choice That Still Carries Real Risk.",
+  "author": "Mio Ristić",
+  "date": "2026-12-18",
+  "category": "USMNT",
+  "excerpt": "Roberto Martínez is set to take charge of the USMNT after leaving Portugal. His international experience brings promise, but questions remain about whether he can take the United States to the next level.",
+  "imageUrl": "https://assets.goal.com/images/v3/imago-sport-1079100261/crop/MM5DGMBUGE5DCNZRGE5G433XMU5DAORRGU4A====/imago-image.jpeg?auto=webp&format=pjpg&width=2048&quality=60",
+  "slug": "roberto-martinez-usmnt-coach"
+},
+{
+  "id": 1064,
+  "title": "Lewandowski Stays in Chicago. Bayern Closed the Door, and the Fire Get to Keep Their Star.",
+  "author": "Mio Ristić",
+  "date": "2026-12-18",
+  "category": "MLS",
+  "excerpt": "Bayern Munich have ruled out a January move for Robert Lewandowski, leaving Chicago Fire with their star striker ahead of the 2027 MLS season.",
+  "imageUrl": "https://assets.goal.com/images/v3/getty-2306419870/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORRGA3Q====/GettyImages-2306419870.jpg?quality=60&auto=webp&format=pjpg&width=2160",
+  "slug": "lewandowski-stays-chicago"
+},
+{
   "id": 1061,
   "title": "Cavan Sullivan Makes History as USMNT Close 2026 With Dominant Win Over Jamaica",
   "author": "Mio Ristić",

@@ -20,6 +20,31 @@ const ACCENT = '#1d4ed8';
 
 const heroItems = [
 
+
+{
+  "title": "NYCFC Hire Lee Johnson After Robbie Keane Talks Stall",
+  "subtitle": "New York City FC turn to the City Football Group network as Lee Johnson takes charge ahead of the 2027 MLS Sprint Season.",
+  "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18121320/GettyImages-2276147516-1024x683.jpg?width=1440&quality=70&auto=webp",
+  "link": "/news/nycfc-hire-lee-johnson",
+  "external": false,
+  "cta": "Read More"
+},
+{
+  "title": "Roberto Martínez Is the USMNT’s New Coach",
+  "subtitle": "A practical appointment for the United States, but questions remain over whether the former Belgium and Portugal manager can take the national team to the next level.",
+  "image": "https://assets.goal.com/images/v3/imago-sport-1079100261/crop/MM5DGMBUGE5DCNZRGE5G433XMU5DAORRGU4A====/imago-image.jpeg?auto=webp&format=pjpg&width=2048&quality=60",
+  "link": "/news/roberto-martinez-usmnt-coach",
+  "external": false,
+  "cta": "Read More"
+},
+{
+  "title": "Lewandowski Stays in Chicago",
+  "subtitle": "Bayern rule out a January return, leaving Chicago Fire with their star striker for 2027.",
+  "image": "https://assets.goal.com/images/v3/getty-2306419870/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORRGA3Q====/GettyImages-2306419870.jpg?quality=60&auto=webp&format=pjpg&width=2160",
+  "link": "/news/lewandowski-stays-chicago",
+  "external": false,
+  "cta": "Read More"
+},
   {
   "title": "MLS Cup 2026 Final Tickets",
   "subtitle": "Vancouver Whitecaps vs. New England Revolution: ticket prices, seating options and how to buy tickets for the final at BC Place.",
@@ -28,31 +53,6 @@ const heroItems = [
   "external": false,
   "cta": "Read More"
 },
-{
-  "title": "Cavan Sullivan Makes History",
-  "subtitle": "The 17-year-old scored twice as the USMNT defeated Jamaica 4-0, closing 2026 with seven consecutive wins.",
-  "image": "/images/usmnt-jamaica.webp",
-  "link": "/news/usmnt-cavan-sullivan-jamaica-win-2026",
-  "external": false,
-  "cta": "Read More"
-},
-{
-  "title": "Vancouver and New England Reach MLS Cup",
-  "subtitle": "One club is trying to finish the job. The other is still waiting for its first.",
-  "image": "/images/getty-muller.webp",
-  "link": "news/vancouver-new-england-mls-cup",
-  "external": false,
-  "cta": "Read More"
-},
-{
-    "title": "Andrea Radrizzani Thinks Like an Investor",
-    "subtitle": "The former Leeds owner appeared on the Business of Sport podcast. His view of football is still more commercial than sporting.",
-    "image": "/images/radrizzani.jpg",
-    "link": "/news/andrea-radrizzani-business-of-sport-podcast",
-    "external": false,
-    "cta": "Read More"
-  },
-
   {
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",
   "subtitle": "Messi still No. 1. Son, Müller, Lewandowski and Griezmann also make the top five.",
@@ -82,33 +82,37 @@ const staffPicks = [
 ];
 
 const blogPosts: Post[] = [
-  {
-  "id": 1061,
-  "title": "Cavan Sullivan Makes History as USMNT Close 2026 With Dominant Win Over Jamaica",
+
+
+{
+  "id": 1062,
+  "title": "New York City FC Hire Lee Johnson After Robbie Keane Talks Stall.",
   "author": "Mio Ristić",
-  "date": "2026-12-14",
-  "excerpt": "Cavan Sullivan scored twice as the United States defeated Jamaica 4-0 in Fort Lauderdale, extending their winning streak to seven matches and giving Steve Cherundolo a perfect start as interim head coach.",
-  "imageUrl": "/images/usmnt-jamaica.webp",
-  "link": "/news/usmnt-cavan-sullivan-jamaica-win-2026"
-},
+  "date": "2026-12-18",
+
+  "excerpt": "New York City FC appoint Lee Johnson as head coach after negotiations with Robbie Keane fail to produce an agreement. The former Lommel SK manager now faces the challenge of leading NYCFC into the 2027 MLS Sprint Season.",
+  "imageUrl": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18121320/GettyImages-2276147516-1024x683.jpg?width=1440&quality=70&auto=webp",
+  "link": "/news/nycfc-hire-lee-johnson"
+}
+,
   {
-  "id": 1059,
-  "title": "Vancouver and New England Reach MLS Cup. One Club Is Trying to Finish the Job. The Other Is Still Waiting for Its First.",
+  "id": 1065,
+  "title": "Roberto Martínez Is the USMNT’s New Coach. It’s a Practical Choice That Still Carries Real Risk.",
   "author": "Mio Ristić",
-  "date": "2026-12-14",
-  "excerpt": "Vancouver Whitecaps are back in the MLS Cup final. New England Revolution are there for the sixth time. Only one of those stories ends with a trophy on Friday night at BC Place.",
-  "imageUrl": "/images/getty-muller.webp",
-  "link": "/news/vancouver-new-england-mls-cup"
+  "date": "2026-12-18",
+  "excerpt": "Roberto Martínez is set to take charge of the USMNT after leaving Portugal. His international experience brings promise, but questions remain about whether he can take the United States to the next level.",
+  "imageUrl": "https://assets.goal.com/images/v3/imago-sport-1079100261/crop/MM5DGMBUGE5DCNZRGE5G433XMU5DAORRGU4A====/imago-image.jpeg?auto=webp&format=pjpg&width=2048&quality=60",
+  "link": "/news/roberto-martinez-usmnt-coach"
 },
-  {
-    "id": 1060,
-    "title": "Andrea Radrizzani Thinks Like an Investor. That Is the Useful Part of His Latest Comments.",
-    "author": "Mio Ristić",
-    "date": "2026-12-11",
-    "excerpt": "The former Leeds owner appeared on the Business of Sport podcast. His view of football is still more commercial than sporting.",
-    "imageUrl": "/images/radrizzani.jpg",
-    "link": "/news/andrea-radrizzani-business-of-sport-podcast"
-  },
+{
+  "id": 1060,
+  "title": "Lewandowski Stays in Chicago. Bayern Closed the Door, and the Fire Get to Keep Their Star.",
+  "author": "Mio Ristić",
+  "date": "2026-12-18",
+  "excerpt": "Bayern Munich have ruled out a January move for Robert Lewandowski, leaving Chicago Fire with their star striker ahead of the 2027 MLS season.",
+  "imageUrl": "https://assets.goal.com/images/v3/getty-2306419870/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORRGA3Q====/GettyImages-2306419870.jpg?quality=60&auto=webp&format=pjpg&width=2160",
+  "link": "/news/lewandowski-stays-chicago"
+},
 
 
 
