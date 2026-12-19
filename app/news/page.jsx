@@ -6,7 +6,6 @@ import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import SanDiegoLogo from '../../public/logos/San_Diego_FC_logo.svg.png';
-import Us11 from '../../public/11.png';
 import { SlUserFollowing } from 'react-icons/sl';
  
 
@@ -2849,42 +2848,7 @@ slug: "nashville-sc-2026-supporters-shield"
       imageUrl: SanDiegoLogo,
       slug: 'san-diego-news',
     },
-    {
-      id: 5,
-      title: 'MLS: Past, Present, and Future',
-      author: 'Mio Ristic',
-      date: 'December 24, 2024',
-      excerpt: "An in-depth analysis of soccer's journey in America.",
-      imageUrl: 'https://images.unsplash.com/photo-1653014741491-ff4c23be99be?q=80&w=1974&auto=format&fit=crop',
-      slug: 'mls-past',
-    },
-    {
-      id: 4,
-      title: 'Top Supplements for Soccer Players',
-      author: 'Mio Ristic',
-      date: 'December 24, 2024',
-      excerpt: 'A countdown of the most memorable moments in the league.',
-      imageUrl: 'https://images.unsplash.com/photo-1662695086526-112d7959fab4?q=80&w=1974&auto=format&fit=crop',
-      slug: 'supplements-in-soccer',
-    },
-    {
-      id: 2,
-      title: 'Women in Soccer: Breaking Barriers',
-      author: 'Mio Ristic',
-      date: 'December 24, 2024',
-      excerpt: 'The role of women in the soccer world.',
-      imageUrl: 'https://images.unsplash.com/photo-1532290278496-3d29b25b691a?q=80&w=2070&auto=format&fit=crop',
-      slug: 'women-in-soccer',
-    },
-    {
-      id: 1,
-      title: 'Welcome to US11',
-      author: 'Mio Ristic',
-      date: 'December 24, 2024',
-      excerpt: 'Nurturing the next generation of soccer stars.',
-      imageUrl: Us11,
-      slug: 'us11',
-    },
+    
   ];
 
   const [visiblePosts, setVisiblePosts] = useState(blogPosts.slice(0, 6));
