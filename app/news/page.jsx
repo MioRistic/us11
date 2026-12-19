@@ -15,6 +15,16 @@ const Blog = () => {
 
 
 {
+  "id": 1067,
+  "title": "Vancouver Whitecaps Are MLS Cup Champions for the First Time in Club History",
+  "author": "Mio Ristić",
+  "date": "December 19, 2026",
+  "category": "MLS",
+  "excerpt": "Mathías Laborda scored the decisive goal as Vancouver Whitecaps defeated the New England Revolution 1-0 at BC Place, winning the first MLS Cup title in club history.",
+  "imageUrl": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18225326/GettyImages-2310614274-1024x683.jpg?width=1440&quality=70&auto=webp",
+  "slug": "vancouver-whitecaps-mls-cup-champions-2026"
+},
+{
   "id": 1066,
   "title": "New York City FC Hire Lee Johnson After Robbie Keane Talks Stall.",
   "author": "Mio Ristić",

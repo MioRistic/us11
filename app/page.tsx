@@ -22,6 +22,14 @@ const heroItems = [
 
 
 {
+  "title": "Vancouver Whitecaps Are MLS Cup Champions",
+  "subtitle": "Mathías Laborda delivers the winning goal as Vancouver claims its first MLS Cup title.",
+  "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18225326/GettyImages-2310614274-1024x683.jpg?width=1440&quality=70&auto=webp",
+  "link": "/news/vancouver-whitecaps-mls-cup-champions-2026",
+  "external": false,
+  "cta": "Read More"
+},
+{
   "title": "NYCFC Hire Lee Johnson After Robbie Keane Talks Stall",
   "subtitle": "New York City FC turn to the City Football Group network as Lee Johnson takes charge ahead of the 2027 MLS Sprint Season.",
   "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18121320/GettyImages-2276147516-1024x683.jpg?width=1440&quality=70&auto=webp",
@@ -45,14 +53,7 @@ const heroItems = [
   "external": false,
   "cta": "Read More"
 },
-  {
-  "title": "MLS Cup 2026 Final Tickets",
-  "subtitle": "Vancouver Whitecaps vs. New England Revolution: ticket prices, seating options and how to buy tickets for the final at BC Place.",
-  "image": "/logos/van-ne.png",
-  "link": "/blog/mls-cup-2026-tickets",
-  "external": false,
-  "cta": "Read More"
-},
+
   {
   "title": "The 10 Best-Selling MLS Jerseys of 2026, Ranked From 10 to 1",
   "subtitle": "Messi still No. 1. Son, Müller, Lewandowski and Griezmann also make the top five.",
@@ -85,6 +86,16 @@ const blogPosts: Post[] = [
 
 
 {
+  "id": 1066,
+  "title": "Vancouver Whitecaps Are MLS Cup Champions for the First Time in Club History",
+  "author": "Mio Ristić",
+  "date": "December 19, 2026",
+
+  "excerpt": "Mathías Laborda scored the decisive goal as Vancouver Whitecaps defeated the New England Revolution 1-0 at BC Place, winning the first MLS Cup title in club history.",
+  "imageUrl": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18225326/GettyImages-2310614274-1024x683.jpg?width=1440&quality=70&auto=webp",
+  "link": "/news/vancouver-whitecaps-mls-cup-champions-2026"
+},
+{
   "id": 1062,
   "title": "New York City FC Hire Lee Johnson After Robbie Keane Talks Stall.",
   "author": "Mio Ristić",
@@ -104,16 +115,6 @@ const blogPosts: Post[] = [
   "imageUrl": "https://assets.goal.com/images/v3/imago-sport-1079100261/crop/MM5DGMBUGE5DCNZRGE5G433XMU5DAORRGU4A====/imago-image.jpeg?auto=webp&format=pjpg&width=2048&quality=60",
   "link": "/news/roberto-martinez-usmnt-coach"
 },
-{
-  "id": 1060,
-  "title": "Lewandowski Stays in Chicago. Bayern Closed the Door, and the Fire Get to Keep Their Star.",
-  "author": "Mio Ristić",
-  "date": "2026-12-18",
-  "excerpt": "Bayern Munich have ruled out a January move for Robert Lewandowski, leaving Chicago Fire with their star striker ahead of the 2027 MLS season.",
-  "imageUrl": "https://assets.goal.com/images/v3/getty-2306419870/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DAORRGA3Q====/GettyImages-2306419870.jpg?quality=60&auto=webp&format=pjpg&width=2160",
-  "link": "/news/lewandowski-stays-chicago"
-},
-
 
 
 
